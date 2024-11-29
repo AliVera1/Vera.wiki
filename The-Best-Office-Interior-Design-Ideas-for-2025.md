@@ -1,4 +1,4 @@
-Office interior design is no longer just about aesthetics; it’s now focused on enhancing productivity, comfort, and creativity. In 2025, innovative ideas merge advanced technology with sustainable designs. If you're looking to transform your office into an inspiring workspace, Vera Company is the ultimate choice for its expertise and creative solutions.
+[Office interior design](https://verainterior.com/en/portfolio/?filter&tax=portfolio-category:6) is no longer just about aesthetics; it’s now focused on enhancing productivity, comfort, and creativity. In 2025, innovative ideas merge advanced technology with sustainable designs. If you're looking to transform your office into an inspiring workspace, Vera Company is the ultimate choice for its expertise and creative solutions.
 
 Top Office Interior Design Trends for 2025
 1. Smart and Tech-Integrated Offices
